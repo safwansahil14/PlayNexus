@@ -1,0 +1,560 @@
+{
+ "counter-strike-2": {
+  "cover": "IMG.neon[0]",
+  "shots": "IMG.neon[0",
+  "short": "The world’s most competitive FPS, rebuilt on the Source 2 engine.",
+  "gp": "Two teams of five — Terrorists and Counter-Terrorists — face off in round-based combat. Win rounds by eliminating the enemy team or completing objectives like planting or defusing the bomb. Economy management decides which weapons and utility your team can afford each round."
+ },
+ "valorant": {
+  "cover": "IMG.neon[1]",
+  "shots": "IMG.neon[1",
+  "short": "Tactical 5v5 shooter where precise gunplay meets unique agent abilities.",
+  "gp": "Attackers try to plant the Spike, defenders try to stop them. Each round you buy weapons and abilities with credits earned from kills and round wins. One life per round means every duel matters."
+ },
+ "fortnite": {
+  "cover": "IMG.neon[2]",
+  "shots": "IMG.neon[2",
+  "short": "The battle royale phenomenon with building, crossovers and constant reinvention.",
+  "gp": "Glide onto the island, loot weapons and materials, build structures for cover and high ground, and outlast 99 other players as the storm shrinks the map."
+ },
+ "apex-legends": {
+  "cover": "IMG.neon[3]",
+  "shots": "IMG.neon[3",
+  "short": "Squad-based battle royale defined by movement and Legend abilities.",
+  "gp": "Drop into a shrinking map in three-person squads, loot gear, and fight to be the last team standing. Ping systems make communication seamless even without voice chat."
+ },
+ "call-of-duty-warzone": {
+  "cover": "IMG.neon[4]",
+  "shots": "IMG.neon[4",
+  "short": "Call of Duty’s massive free battle royale with up to 150 players.",
+  "gp": "Deploy solo or in squads, loot loadouts, win Gulag duels for a second life, and survive the collapsing circle to claim victory."
+ },
+ "pubg-battlegrounds": {
+  "cover": "IMG.neon[5]",
+  "shots": "IMG.neon[5",
+  "short": "The original battle royale that started the genre.",
+  "gp": "Parachute onto vast maps, scavenge for weapons and armour, and navigate the playzone as it narrows. Realistic weapon handling rewards positioning over reflexes."
+ },
+ "pubg-mobile": {
+  "cover": "IMG.controller[0]",
+  "shots": "IMG.controller[0",
+  "short": "The mobile battle royale juggernaut with millions of daily players.",
+  "gp": "Drop in, loot, and survive against 99 other players. Updated constantly with new maps, modes and collaboration events."
+ },
+ "genshin-impact": {
+  "cover": "IMG.fantasy[0]",
+  "shots": "IMG.fantasy[0",
+  "short": "An anime open-world adventure across the magical world of Teyvat.",
+  "gp": "Swap between a party of four characters to combine elements — vaporise, melt, superconduct — for explosive damage. Explore climbing, gliding and puzzle-filled landscapes."
+ },
+ "honkai-star-rail": {
+  "cover": "IMG.space[1]",
+  "shots": "IMG.space[1",
+  "short": "Turn-based space fantasy RPG aboard the Astral Express.",
+  "gp": "Build a four-character team that exploits enemy weaknesses, triggers follow-up attacks and unleashes devastating ultimates in polished turn-based battles."
+ },
+ "league-of-legends": {
+  "cover": "IMG.esports[0]",
+  "shots": "IMG.esports[0",
+  "short": "The most-played competitive game on Earth — five vs five, three lanes.",
+  "gp": "Five players push through three lanes to destroy the enemy Nexus. Last-hitting minions earns gold, jungle camps give buffs, and teamfights around objectives decide games."
+ },
+ "dota-2": {
+  "cover": "IMG.esports[1]",
+  "shots": "IMG.esports[1",
+  "short": "The deepest MOBA ever made, home of The International.",
+  "gp": "Two teams defend their Ancient across three lanes, denying enemy farm, securing Roshan kills and coordinating five-man pushes with game-changing ultimates."
+ },
+ "world-of-warcraft": {
+  "cover": "IMG.fantasy[1]",
+  "shots": "IMG.fantasy[1",
+  "short": "The MMORPG that defined the genre, across 20 years of Azeroth.",
+  "gp": "Choose a class, quest through massive continents, group up for dungeons and 20-player raids, and battle other players in PvP."
+ },
+ "final-fantasy-xiv": {
+  "cover": "IMG.fantasy[2]",
+  "shots": "IMG.fantasy[2",
+  "short": "A story-driven MMORPG celebrated for its narrative and community.",
+  "gp": "Level every job on one character, progress through the award-winning main story, tackle eight-player trials and 24-player raids, and decorate your own house."
+ },
+ "the-witcher-3": {
+  "cover": "IMG.fantasy[3]",
+  "shots": "IMG.fantasy[3",
+  "short": "Geralt’s genre-defining open-world hunt for Ciri.",
+  "gp": "Play as monster hunter Geralt of Rivia — prepare potions and oils, cast simple signs, and make choices that ripple across a vast, living continent."
+ },
+ "elden-ring": {
+  "cover": "IMG.fantasy[4]",
+  "shots": "IMG.fantasy[4",
+  "short": "FromSoftware’s brutal and beautiful open world, guided by a collaborator on the worldbuilding: George R. R. Martin.",
+  "gp": "Explore the Lands Between at your own pace. Death is expected: learn boss patterns, summon co-op allies, and build your Tarnished around hundreds of weapons and spells."
+ },
+ "baldurs-gate-3": {
+  "cover": "IMG.medieval[0]",
+  "shots": "IMG.medieval[0",
+  "short": "The award-winning RPG where nearly everything is possible.",
+  "gp": "Create a custom hero or origin character, roll dice for persuasion and deception, and solve encounters with fire, water, physics and creativity in fully simulated battles."
+ },
+ "cyberpunk-2077": {
+  "cover": "IMG.neon[1]",
+  "shots": "IMG.neon[1",
+  "short": "A neon-drenched open-world RPG in the deadly city of Night City.",
+  "gp": "Build V with cyberware, hacking and weapons across three playstyles, drive or fight through an open city, and shape the story with branching choices."
+ },
+ "red-dead-redemption-2": {
+  "cover": "IMG.pirates[1]",
+  "shots": "IMG.pirates[1",
+  "short": "Rockstar’s epic outlaw saga across the dying American frontier.",
+  "gp": "Ride, shoot and survive across five fictional states. Rob trains, hunt legendary animals, or simply sit by the campfire as the gang’s story plays out."
+ },
+ "gta-v": {
+  "cover": "IMG.neon[2]",
+  "shots": "IMG.neon[2",
+  "short": "Los Santos, three criminals, and the ever-evolving GTA Online.",
+  "gp": "Switch between Michael, Franklin and Trevor mid-mission, plan elaborate heists, and build a criminal empire in GTA Online with up to 29 other players."
+ },
+ "minecraft": {
+  "cover": "IMG.fantasy[0]",
+  "shots": "IMG.fantasy[0",
+  "short": "Build anything, survive everything — the best-selling game ever.",
+  "gp": "Punch trees, craft tools, mine deep for diamonds, build anything you imagine, and survive night-time monsters — or switch to Creative and build without limits."
+ },
+ "roblox": {
+  "cover": "IMG.setup[2]",
+  "shots": "IMG.setup[2",
+  "short": "Millions of player-created experiences in one giant platform.",
+  "gp": "Jump between millions of community-made experiences, or build your own with Roblox Studio and earn from your creations."
+ },
+ "free-fire": {
+  "cover": "IMG.controller[1]",
+  "shots": "IMG.controller[1",
+  "short": "Fast 10-minute battle royale matches built for mobile.",
+  "gp": "Drop onto a small map, loot fast, use character skills tactically and survive the shrinking zone in rapid-fire matches designed for phones."
+ },
+ "rocket-league": {
+  "cover": "IMG.racing[0]",
+  "shots": "IMG.racing[0",
+  "short": "Rocket-powered football with cars. Simple to learn, brutal to master.",
+  "gp": "Two teams of three hit a giant ball into the opposing goal using boost-powered cars. Physics-based trick shots and wall-riding aerials separate pros from beginners."
+ },
+ "fifa-ea-fc": {
+  "cover": "IMG.sports[0]",
+  "shots": "IMG.sports[0",
+  "short": "The world’s football game, formerly known as FIFA.",
+  "gp": "Play authentic 11v11 football, build a dream squad in Ultimate Team, or take your club through Career Mode with live tune-ups all season."
+ },
+ "forza-horizon-5": {
+  "cover": "IMG.racing[1]",
+  "shots": "IMG.racing[1",
+  "short": "Open-world racing across the vibrant landscapes of Mexico.",
+  "gp": "Drive everything from hatchbacks to hypercars through jungle, desert and volcano biomes, joining hundreds of players in shared-world events and races."
+ },
+ "mario-kart-8-deluxe": {
+  "cover": "IMG.racing[2]",
+  "shots": "IMG.racing[2",
+  "short": "The best-selling Switch game and the definitive party racer.",
+  "gp": "Race solo or with up to 12 players online, hoarding shells and bananas to sabotage friends across vibrant, item-strewn circuits."
+ },
+ "rust": {
+  "cover": "IMG.horror[1]",
+  "shots": "IMG.horror[1",
+  "short": "Naked, cold and alone: the hardcore multiplayer survival classic.",
+  "gp": "Gather resources, craft and defend a fortified base from raiders, manage hunger and radiation, and log off hoping your walls hold until morning."
+ },
+ "valheim": {
+  "cover": "IMG.fantasy[2]",
+  "shots": "IMG.fantasy[2",
+  "short": "Norse-inspired cooperative survival that became a phenomenon.",
+  "gp": "Gather, craft and build mead halls with friends, then hunt the elder beasts of Norse legend across biomes that each demand new gear and preparation."
+ },
+ "ark-survival-evolved": {
+  "cover": "IMG.scifi[2]",
+  "shots": "IMG.scifi[2",
+  "short": "Survive among dinosaurs on a mysterious prehistoric island.",
+  "gp": "Knock out and feed wild creatures to tame them, from dodos to T. rexes, craft high-tier tech gear and tribe up to dominate official servers."
+ },
+ "resident-evil-4-remake": {
+  "cover": "IMG.horror[0]",
+  "shots": "IMG.horror[0",
+  "short": "The remake of survival horror’s most influential game.",
+  "gp": "Survive waves of Ganados with knife parries, precise gunplay and resource-scarce inventory management, alongside new optional stealth and parry systems."
+ },
+ "phasmophobia": {
+  "cover": "IMG.horror[2]",
+  "shots": "IMG.horror[2",
+  "short": "Co-op ghost hunting that made a generation afraid of the dark.",
+  "gp": "Enter haunted locations, identify the ghost type from its behaviour and evidence, and escape before it targets you. Voice recognition means the ghost hears you."
+ },
+ "dead-by-daylight": {
+  "cover": "IMG.horror[3]",
+  "shots": "IMG.horror[3",
+  "short": "Four survivors, one killer — asymmetric horror with iconic killers.",
+  "gp": "Survivors dodge, vault and heal while repairing five generators; the killer patrols with unique powers. Chase, hide, sacrifice — the fog decides."
+ },
+ "age-of-empires-4": {
+  "cover": "IMG.medieval[2]",
+  "shots": "IMG.medieval[2",
+  "short": "The return of the landmark historical RTS series.",
+  "gp": "Gather resources, advance through four ages, build wonders and command massed armies in sieges and field battles against AI or human opponents."
+ },
+ "civilization-vi": {
+  "cover": "IMG.medieval[3]",
+  "shots": "IMG.medieval[3",
+  "short": "One more turn… of the definitive 4X strategy series.",
+  "gp": "Settle cities, research technologies, wage diplomacy or war and race for cultural, scientific or domination victories across procedurally generated maps."
+ },
+ "starcraft-2": {
+  "cover": "IMG.space[0]",
+  "shots": "IMG.space[0",
+  "short": "The legendary sci-fi RTS, now free to play.",
+  "gp": "Command Terran, Zerg or Protoss armies, balancing macro economy with micro control in matches of pure mechanical skill."
+ },
+ "stardew-valley": {
+  "cover": "IMG.fantasy[1]",
+  "shots": "IMG.fantasy[1",
+  "short": "Escape to the countryside and build the farm of your dreams.",
+  "gp": "Balance farm seasons, mining, fishing and social calendars. Over a decade of free updates keeps adding content, including the 1.6 update."
+ },
+ "the-sims-4": {
+  "cover": "IMG.setup[0]",
+  "shots": "IMG.setup[0",
+  "short": "Create Sims, build homes and live alternate lives.",
+  "gp": "Control every aspect of your Sims’ lives, from furniture placement to relationships, with expansions adding seasons, pets, university and more."
+ },
+ "cities-skylines-2": {
+  "cover": "IMG.neon[3]",
+  "shots": "IMG.neon[3",
+  "short": "The deepest city-builder ever released.",
+  "gp": "Zone districts, lay road networks, manage utilities, transit and finances, and watch a living city of thousands respond to your planning."
+ },
+ "terraria": {
+  "cover": "IMG.horror[3]",
+  "shots": "IMG.horror[3",
+  "short": "Dig, fight, explore, build — a 2D world of endless adventure.",
+  "gp": "Mine ores, fight bosses that gate progression, and construct elaborate bases, all while biome hazards and events keep the world unpredictable."
+ },
+ "zelda-tears-of-the-kingdom": {
+  "cover": "IMG.fantasy[3]",
+  "shots": "IMG.fantasy[3",
+  "short": "Hyrule’s sky, surface and depths await in the ultimate open-air adventure.",
+  "gp": "Fuse weapons, lift objects with Ultrahand and construct vehicles to traverse sky, land and underworld in a physics playground of a kingdom."
+ },
+ "god-of-war-ragnarok": {
+  "cover": "IMG.medieval[1]",
+  "shots": "IMG.medieval[1",
+  "short": "Kratos and Atreus face the end of days across the Nine Realms.",
+  "gp": "Chain axe, spear and fist combos against mythological beasts, solve realm puzzles and explore the Nine Realms as both Kratos and Atreus."
+ },
+ "hollow-knight": {
+  "cover": "IMG.neon[4]",
+  "shots": "IMG.neon[4",
+  "short": "A hand-drawn metroidvania masterpiece beneath a fallen kingdom.",
+  "gp": "Explore an interconnected 2D kingdom, unlock movement abilities that open new paths, and challenge brutal bosses with charms that reshape your build."
+ },
+ "hades": {
+  "cover": "IMG.neon[5]",
+  "shots": "IMG.neon[5",
+  "short": "Escape the underworld in the roguelike that made the genre mainstream.",
+  "gp": "Hack through randomized chambers, stack boons from Olympian gods and escape to the surface — again and again — with each run different from the last."
+ },
+ "among-us": {
+  "cover": "IMG.setup[1]",
+  "shots": "IMG.setup[1",
+  "short": "The social deduction phenomenon: find the impostor among the crew.",
+  "gp": "Play with 4–15 friends: finish tasks, report bodies, debate and vote. Impostors win by deception; crew wins by trust and deduction."
+ },
+ "street-fighter-6": {
+  "cover": "IMG.esports[2]",
+  "shots": "IMG.esports[2",
+  "short": "The king of fighting games returns with modern and classic controls.",
+  "gp": "Learn fundamentals with Modern controls or dive into classic inputs, then take your skills into ranked, casual lobbies or the World Tour story."
+ },
+ "tekken-8": {
+  "cover": "IMG.esports[3]",
+  "shots": "IMG.esports[3",
+  "short": "The 3D fighting giant’s aggressive new generation.",
+  "gp": "Master 3D movement and juggle combos, punish with Heat systems and duel through ranked, arcade or the cinematic Story Mode."
+ },
+ "ea-fc-mobile": {
+  "cover": "IMG.sports[1]",
+  "shots": "IMG.sports[1",
+  "short": "Console-quality football, pocket-sized.",
+  "gp": "Collect player cards, build your ultimate squad and compete in quick matches and leagues against players worldwide."
+ },
+ "nba-2k25": {
+  "cover": "IMG.sports[2]",
+  "shots": "IMG.sports[2",
+  "short": "The premier basketball simulation with ProPLAY technology.",
+  "gp": "Control every dribble and jumper, build a MyPLAYER through the City, and take on MyTEAM or online leagues."
+ },
+ "sea-of-thieves": {
+  "cover": "IMG.pirates[0]",
+  "shots": "IMG.pirates[0",
+  "short": "The shared-world pirate adventure where every voyage is a story.",
+  "gp": "Crew a ship with friends, vote on voyages, navigate by map and stars, and defend your loot from rival crews in ship-to-ship battles."
+ },
+ "it-takes-two": {
+  "cover": "IMG.controller[2]",
+  "shots": "IMG.controller[2",
+  "short": "The two-player co-op adventure that won Game of the Year 2021.",
+  "gp": "Every level grants new abilities that only work in tandem with your partner, from splitting bodies to shrinking into garden battles."
+ },
+ "celeste": {
+  "cover": "IMG.space[2]",
+  "shots": "IMG.space[2",
+  "short": "Climb the mountain, challenge yourself, find yourself.",
+  "gp": "Dash, climb and jump through hundreds of hand-crafted rooms that remix into harder B-sides, C-sides and community mods."
+ },
+ "portal-2": {
+  "cover": "IMG.setup[2]",
+  "shots": "IMG.setup[2",
+  "short": "The funniest, smartest puzzle game ever made.",
+  "gp": "Place linked portals to redirect momentum, lasers and yourself through test chambers — solo or in a separate co-op campaign."
+ },
+ "osu": {
+  "cover": "IMG.setup[3]",
+  "shots": "IMG.setup[3",
+  "short": "The free-to-play rhythm game with a worldwide community.",
+  "gp": "Click, slide and spin to the beat, chase accuracy scores and leaderboards across four game modes."
+ },
+ "delta-force": {
+  "cover": "IMG.scifi[0]",
+  "shots": "IMG.scifi[0",
+  "short": "The revival of the classic shooter franchise with extraction and warfare modes.",
+  "gp": "Choose operators with unique gadgets across Hazard Operations (extraction) and massive PvP warfare maps."
+ },
+ "the-finals": {
+  "cover": "IMG.neon[0]",
+  "shots": "IMG.neon[0",
+  "short": "A destructible virtual arena where every wall can come down.",
+  "gp": "Three squads compete to bank the most cash in chaotic, destructible arenas, with light, medium and heavy builds creating team dynamics."
+ },
+ "marvel-rivals": {
+  "cover": "IMG.scifi[1]",
+  "shots": "IMG.scifi[1",
+  "short": "Superhero team shooter where Marvel heroes combine powers.",
+  "gp": "Draft hero rosters, activate unique team-up combos between characters, and fight for objectives on destructible Marvel battlegrounds."
+ },
+ "overwatch-2": {
+  "cover": "IMG.scifi[2]",
+  "shots": "IMG.scifi[2",
+  "short": "Team-based hero shooter with iconic characters.",
+  "gp": "Build a balanced team of tanks, damage and support heroes, combining ultimates to win objective fights on stylish global maps."
+ },
+ "doom-eternal": {
+  "cover": "IMG.horror[2]",
+  "shots": "IMG.horror[2",
+  "short": "Push-forward action horror: rip and tear until it is done.",
+  "gp": "Fight arena battles where standing still means dying: switch weapons, use flame belch for health and glory kills for ammo in a violent ballet."
+ },
+ "halo-infinite": {
+  "cover": "IMG.space[3]",
+  "shots": "IMG.space[3",
+  "short": "Master Chief returns with the best sandbox shooter on Xbox.",
+  "gp": "Use the grappling hook to swing across a semi-open ringworld, while multiplayer offers classic arena combat and big team battles."
+ },
+ "escape-from-tarkov": {
+  "cover": "IMG.neon[5]",
+  "shots": "IMG.neon[5",
+  "short": "The hardcore extraction shooter where every raid can end in ruin.",
+  "gp": "Gear up from your stash, navigate detailed raids with ballistics, healing and stamina depth, and reach extraction points before other players take it all."
+ },
+ "splatoon-3": {
+  "cover": "IMG.neon[1]",
+  "shots": "IMG.neon[1",
+  "short": "Nintendo’s ink-splattering third-person shooter phenomenon.",
+  "gp": "Cover territory, fling subs and specials, and climb ranked ladders in a world of fashion, music and inklings."
+ },
+ "warframe": {
+  "cover": "IMG.space[4]",
+  "shots": "IMG.space[4",
+  "short": "Play as a biomechanical ninja in this generous free-to-play epic.",
+  "gp": "Slide-attack through missions, farm for new frames and weapons, and explore sprawling open worlds from Plains of Eidolon to Duviri."
+ },
+ "destiny-2": {
+  "cover": "IMG.space[0]",
+  "shots": "IMG.space[0",
+  "short": "The definitive looter-shooter with incredible gunplay and raids.",
+  "gp": "Build craft with subclasses and exotics, run three-player dungeons and six-player raids, and chase god-roll weapons across activities."
+ },
+ "no-mans-sky": {
+  "cover": "IMG.space[2]",
+  "shots": "IMG.space[2",
+  "short": "Explore 18 quintillion procedurally generated planets.",
+  "gp": "Fly seamlessly from space to planet surfaces, mine resources, trade, build bases and uncover the mystery at the centre of the galaxy."
+ },
+ "starfield": {
+  "cover": "IMG.space[1]",
+  "shots": "IMG.space[1",
+  "short": "Bethesda’s first new universe in 25 years — a thousand planets to explore.",
+  "gp": "Mix first-person shooting, ship piloting, outpost building and dialogue-heavy questing across handcrafted worlds and generated ones."
+ },
+ "diablo-iv": {
+  "cover": "IMG.horror[0]",
+  "shots": "IMG.horror[0",
+  "short": "Return to Sanctuary in the darkest Diablo yet.",
+  "gp": "Slay demons across an open world, perfect builds with aspects and paragon boards, and test them in Nightmare Dungeons and PvP zones."
+ },
+ "path-of-exile-2": {
+  "cover": "IMG.medieval[0]",
+  "shots": "IMG.medieval[0",
+  "short": "The deep, fair free-to-play ARPG rival.",
+  "gp": "Slaughter through dark campaigns, customise builds across a vast passive tree, and farm endgame maps in pursuit of perfect loot."
+ },
+ "lost-ark": {
+  "cover": "IMG.fantasy[4]",
+  "shots": "IMG.fantasy[4",
+  "short": "The isometric MMORPG with spectacular raid encounters.",
+  "gp": "Level through classes with identity skills, then chase gear in horizontal progression islands and hard-hitting Legion Raids."
+ },
+ "wuthering-waves": {
+  "cover": "IMG.fantasy[2]",
+  "shots": "IMG.fantasy[2",
+  "short": "The action gacha with the smoothest combat in the genre.",
+  "gp": "Chain echo transformations, perfect dodges and resonator swaps in combat that flows like a character action game."
+ },
+ "zenless-zone-zero": {
+  "cover": "IMG.neon[3]",
+  "shots": "IMG.neon[3",
+  "short": "HoYoverse’s stylish urban action gacha.",
+  "gp": "Switch agents mid-combo, trigger perfect assists and build teams around faction synergies in snappy 3v3 battles."
+ },
+ "fate-grand-order": {
+  "cover": "IMG.medieval[1]",
+  "shots": "IMG.medieval[1",
+  "short": "The turn-based gacha saga that made history on mobile.",
+  "gp": "Command card-based battles, level your Servants and experience one of the deepest stories in mobile gaming."
+ },
+ "arknights": {
+  "cover": "IMG.scifi[3]",
+  "shots": "IMG.scifi[3",
+  "short": "Tower-defense gacha with a dark, engrossing story.",
+  "gp": "Deploy operators on grid maps, block lanes and channel skills to defend against waves of enemies across hundreds of stages."
+ },
+ "clash-of-clans": {
+  "cover": "IMG.medieval[3]",
+  "shots": "IMG.medieval[3",
+  "short": "The village-building strategy classic on mobile.",
+  "gp": "Upgrade buildings and defences, train armies with distinct units, and attack other villages for loot in real time."
+ },
+ "clash-royale": {
+  "cover": "IMG.medieval[2]",
+  "shots": "IMG.medieval[2",
+  "short": "Real-time card battler set in the Clash universe.",
+  "gp": "Collect and upgrade cards, deploy troops with perfect timing, and destroy enemy towers while defending your own."
+ },
+ "total-war-warhammer-3": {
+  "cover": "IMG.medieval[0]",
+  "shots": "IMG.medieval[0",
+  "short": "The spectacular strategy trilogy finale across the Warhammer world.",
+  "gp": "Command thousands of troops in real-time battles while managing empire strategy on the campaign map."
+ },
+ "frostpunk": {
+  "cover": "IMG.horror[1]",
+  "shots": "IMG.horror[1",
+  "short": "The society survival game set in a frozen apocalypse.",
+  "gp": "Balance heat, resources and hope while passing laws that define what kind of leader you are. The generators must not go out."
+ },
+ "age-of-wonders-4": {
+  "cover": "IMG.fantasy[3]",
+  "shots": "IMG.fantasy[3",
+  "short": "The ultimate fantasy 4X strategy sandbox.",
+  "gp": "Explore, expand and exploit across layered maps while researching tomes that evolve your people’s form and magic."
+ },
+ "fall-guys": {
+  "cover": "IMG.setup[0]",
+  "shots": "IMG.setup[0",
+  "short": "Wholesome chaos: 60-player obstacle-course battle royale.",
+  "gp": "Qualify through rounds of slapstick mini-games, grabbing crowns in the final showdown."
+ },
+ "monopoly-go": {
+  "cover": "IMG.controller[3]",
+  "shots": "IMG.controller[3",
+  "short": "The casual board game phenomenon on mobile.",
+  "gp": "Roll dice, build landmarks, raid friends’ banks and complete sticker albums in quick casual sessions."
+ },
+ "animal-crossing": {
+  "cover": "IMG.fantasy[0]",
+  "shots": "IMG.fantasy[0",
+  "short": "Build your island paradise at your own pace.",
+  "gp": "Gather resources, craft furniture, terraform the landscape and build a community of charming animal villagers in real time."
+ },
+ "flight-simulator": {
+  "cover": "IMG.space[3]",
+  "shots": "IMG.space[3",
+  "short": "Fly anywhere on Earth with photorealistic detail.",
+  "gp": "Fly from any airport on Earth with realistic systems, live air traffic and a huge community mod ecosystem."
+ },
+ "farming-simulator-25": {
+  "cover": "IMG.fantasy[1]",
+  "shots": "IMG.fantasy[1",
+  "short": "The most authentic farming simulation, now with rice farming.",
+  "gp": "Manage crops, livestock and machinery across seasons, expanding your farm solo or in multiplayer."
+ },
+ "euro-truck-simulator-2": {
+  "cover": "IMG.racing[3]",
+  "shots": "IMG.racing[3",
+  "short": "The relaxing trucking phenomenon across a beautifully mapped Europe.",
+  "gp": "Deliver cargo across country borders, tune trucks, hire drivers and expand your fleet through dozens of map DLC regions."
+ },
+ "palworld": {
+  "cover": "IMG.fantasy[2]",
+  "shots": "IMG.fantasy[2",
+  "short": "Catch creatures, build bases… and put them to work in your factories.",
+  "gp": "Catch over 100 Pals, build bases they can automate, craft weapons and gear, and take on tower bosses across the Palpagos Islands."
+ },
+ "subnautica": {
+  "cover": "IMG.space[4]",
+  "shots": "IMG.space[4",
+  "short": "Crash-land on an alien ocean world — and dive into its depths.",
+  "gp": "Manage oxygen and hunger while crafting gear and submersibles, descending from sunny shallows to crushing, dark voids."
+ },
+ "the-forest-sons": {
+  "cover": "IMG.horror[2]",
+  "shots": "IMG.horror[2",
+  "short": "Survive a cannibal-infested island with your AI companion Kelvin.",
+  "gp": "Chop, build and defend while Kelvin the AI companion follows orders and Virginia wanders — all while uncovering the island’s dark secrets."
+ },
+ "days-gone": {
+  "cover": "IMG.horror[3]",
+  "shots": "IMG.horror[3",
+  "short": "A drifter, a broken world, and hordes of hundreds.",
+  "gp": "Scavenge, craft and fight using stealth or brute force, managing stamina and bike fuel across an open wilderness."
+ },
+ "little-nightmares-2": {
+  "cover": "IMG.horror[0]",
+  "shots": "IMG.horror[0",
+  "short": "A childhood nightmare you can’t wake up from.",
+  "gp": "Sneak, solve and flee through cinematic 2.5D environments where failure means being caught by things you’d rather not see."
+ },
+ "outlast-trials": {
+  "cover": "IMG.horror[1]",
+  "shots": "IMG.horror[1",
+  "short": "Cold War experiments and co-op horror without weapons.",
+  "gp": "Complete objectives in dark facilities while hiding from horrors, with night vision, limited stamina and no way to fight back."
+ },
+ "skull-and-bones": {
+  "cover": "IMG.pirates[2]",
+  "shots": "IMG.pirates[2",
+  "short": "Naval warfare and piracy on the Indian Ocean.",
+  "gp": "Master wind-aware naval combat, upgrade ships, and take on PvPvE smuggling routes and world events."
+ },
+ "astroneer": {
+  "cover": "IMG.space[3]",
+  "shots": "IMG.space[3",
+  "short": "Reshape planets and build interstellar bases in this charming sandbox.",
+  "gp": "Collect resources, construct vehicles and habitats, and activate planetary cores solo or with friends."
+ },
+ "golf-with-friends": {
+  "cover": "IMG.controller[0]",
+  "shots": "IMG.controller[0",
+  "short": "Chaotic 12-player miniature golf with hilarious physics.",
+  "gp": "Sink balls through gravity-defying holes with jump, sticky and other modifier modes for maximum chaos."
+ },
+ "wrestlequest": {
+  "cover": "IMG.esports[1]",
+  "shots": "IMG.esports[1",
+  "short": "A turn-based RPG set in the world of professional wrestling.",
+  "gp": "Master timing-based combat, tag in partners and build your wrestling persona through a heroic story."
+ }
+}

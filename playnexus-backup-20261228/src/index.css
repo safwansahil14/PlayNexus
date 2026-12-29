@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #050508;
+  --bg-elevated: #14141d;
+  --border: #22222f;
+  --text: #f4f4f7;
+  --text-muted: #9b9ba8;
+  --accent-violet: #8b5cf6;
+  --accent-cyan: #22d3ee;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Sora', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(139, 92, 246, 0.4);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0f;
+}
+::-webkit-scrollbar-thumb {
+  background: #2d2d3d;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8b5cf6;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-violet px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-violet-deep hover:shadow-glow-violet focus:outline-none focus:ring-2 focus:ring-violet-soft disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-night-600 bg-night-800 px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:border-violet hover:text-violet-soft focus:outline-none focus:ring-2 focus:ring-violet-soft disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-cyan {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-cyan-neon px-5 py-2.5 text-sm font-bold text-night-950 transition-all duration-200 hover:shadow-glow-cyan focus:outline-none focus:ring-2 focus:ring-cyan-soft disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .input-dark {
+    @apply w-full rounded-xl border border-night-600 bg-night-850 px-4 py-2.5 text-sm text-white placeholder:text-night-600 focus:border-violet focus:outline-none focus:ring-1 focus:ring-violet;
+  }
+  .card-surface {
+    @apply rounded-2xl border border-night-700 bg-night-850 shadow-card;
+  }
+  .section-title {
+    @apply text-2xl font-bold tracking-tight text-white sm:text-3xl;
+  }
+  .skeleton {
+    @apply animate-shimmer rounded-xl bg-night-800;
+    background-image: linear-gradient(90deg, #14141d 0px, #22222f 120px, #14141d 240px);
+    background-size: 400px 100%;
+    background-repeat: no-repeat;
+  }
+}
